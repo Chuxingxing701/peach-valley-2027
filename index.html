@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#f5dfd9" />
+  <title>2027 · 羊·桃花谷 | 新年安好</title>
+  <meta name="description" content="春风拂过桃花谷，一份实时流转光影的 2027 丁未羊年祝福。" />
+  <meta property="og:title" content="2027 · 羊·桃花谷 | 新年安好" />
+  <meta property="og:description" content="点开看看这一刻的桃花谷与小羊，祝你 2027 顺遂安康。" />
+  <script type="module" crossorigin src="./assets/index-B7itm3aa.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-Qg95VtyC.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-wrzyyRcF.css">
+</head>
+<body>
+  <div id="canvas-wrap"></div>
+
+  <!-- 零 WebGL 开销上下极轻护眼渐变，托起文字而不遮挡画面 -->
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- 首屏柔和淡入幕布 -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-mark">二〇二七 · 丁未</div>
+      <div class="loader-sub">桃花谷光影酝酿中</div>
+      <div class="loader-bar"><span id="loader-progress"></span></div>
+    </div>
+  </div>
+
+  <!-- 顶部祝福排版（拖动赏景时自动轻柔淡隐） -->
+  <header id="blessing-layer" class="blessing-layer">
+    <div class="blessing-eyebrow">
+      <span class="seal">丁未</span>
+      <span class="eyebrow-text">二〇二七 · 羊·桃花谷</span>
+    </div>
+    <h1 id="blessing-salutation" class="blessing-salutation">见字如晤</h1>
+    <div class="hairline"></div>
+    <p id="blessing-body" class="blessing-body"></p>
+    <p id="blessing-extra" class="blessing-extra" hidden></p>
+    <div id="blessing-sign" class="blessing-sign" hidden></div>
+  </header>
+
+  <!-- 底部极简信息与轻交互条 -->
+  <footer class="hud-bottom">
+    <div id="drag-hint" class="drag-hint">轻滑可漫游花谷 · 双指微缩放</div>
+
+    <div class="hud-bar">
+      <button id="btn-weather" class="pill-btn" type="button" aria-label="查看或切换光影时段">
+        <span class="status-dot" id="status-dot"></span>
+        <span id="tz-label">布达佩斯 · 实时光影</span>
+      </button>
+
+      <div class="hud-actions">
+        <button id="btn-audio" class="icon-btn" type="button" aria-label="开启或关闭花谷声景" title="花谷声景">
+          <span id="audio-btn-text">声景 · 关</span>
+        </button>
+        <button id="btn-toggle-card" class="icon-btn" type="button" aria-label="显隐祝福文字" title="显隐祝福">
+          <span id="toggle-card-text">收起寄语</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 点击时间天气徽章展开的极简光影预览（默认收起，不干扰画面） -->
+    <div id="time-drawer" class="time-drawer" hidden>
+      <div class="drawer-meta" id="drawer-meta">同步中欧时区（CET）实时日照与天色</div>
+      <div class="drawer-pills">
+        <button class="mode-chip active" data-mode="live" type="button">实时</button>
+        <button class="mode-chip" data-mode="afternoon" type="button">暖阳午后</button>
+        <button class="mode-chip" data-mode="golden" type="button">黄金斜阳</button>
+        <button class="mode-chip" data-mode="twilight" type="button">霞光暮色</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WebGL 异常降级提示 -->
+  <div id="webgl-fallback" class="fallback" hidden>
+    <div class="fallback-card">
+      <h2>2027 · 羊·桃花谷</h2>
+      <p id="fallback-msg">当前设备暂不支持 3D 实时渲染，请尝试在系统浏览器中打开。祝你 2027 丁未新年顺遂安康！</p>
+    </div>
+  </div>
+
+</body>
+</html>
